@@ -50,6 +50,10 @@ The overall process for creating an image that you can submit as a Droplet based
 
     To disable this feature for any new users of your 1-Click App, simply visit the Vendor Portal to edit your 1-Click App, removing the checkboxes next to all database engines. Once you save the edits, customers will no longer be given the option to add a managed database. Note that existing customers who have already deployed a managed database in conjunction with your 1-Click App will not be affected by that removal, and their managed databases will continue to operate.
 
+## Vendor Security and Image Quality Guidelines
+
+Before submitting a Droplet-based 1-Click App, review the [Vendor 1-Click Security & Image Quality Guidelines](GUIDELINES.md). These guidelines cover supported base operating systems and runtimes, container image pinning, bundled binaries, secure defaults, first-boot credentials, vulnerability response, and a pre-submission checklist.
+
 ## Build Automation with Packer
 
 [Packer](https://www.packer.io/intro) is a tool for creating images from a single source configuration. Using this Packer template reduces the entire process of creating, configuring, validating, and snapshotting a build Droplet to a single command:
